@@ -1,0 +1,6 @@
+{
+  "name": "Zenova Media Admin Dashboard",
+  "description": "Secure Next.js/React Admin Dashboard for Zenova Media with Supabase integration to manage creator approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
